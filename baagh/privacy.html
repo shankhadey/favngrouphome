@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baagh Privacy Policy — Favn Group</title>
+<meta name="description" content="Baagh collects no data: no internet permission, everything is checked on your phone.">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='34' fill='%23d4a853'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#faf9f6;--bg2:#ffffff;--border:#e7e4dd;--text:#16161a;--muted:#5d5d66;--accent:#8a5f17}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;background:rgba(250,249,246,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 1.5rem;height:60px;display:flex;align-items:center}
+.logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:.05em;color:var(--text);text-decoration:none}
+.logo span{color:#d4a853}
+main{max-width:760px;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2rem,5vw,2.8rem);line-height:1.15;margin-bottom:.5rem}
+.updated{color:var(--muted);font-size:.9rem;margin-bottom:2.5rem}
+h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;margin:2.2rem 0 .7rem}
+p,li{color:var(--muted)}
+p{margin-bottom:1rem}
+ul{margin:0 0 1rem 1.2rem} li{margin-bottom:.45rem}
+strong{color:var(--text);font-weight:500}
+a{color:var(--accent)}
+.box{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;margin:1.5rem 0}
+table{width:100%;border-collapse:collapse;margin:.5rem 0 1.25rem;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .6rem;border-bottom:1px solid var(--border);color:var(--muted)}
+th{color:var(--text);font-weight:500}
+footer{border-top:1px solid var(--border);padding:2rem 1.5rem;text-align:center;color:#5d5d66;font-size:.85rem}
+footer a{color:#5d5d66;text-decoration:none}
+@media(max-width:600px){tr:first-child{display:none} th,td{display:block;border:0;padding:.2rem 0} tr{display:block;border-bottom:1px solid var(--border);padding:.6rem 0}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="../">FAVN<span>.</span></a></nav>
+<main>
+<h1>Baagh Privacy Policy</h1>
+<p class="updated">Last updated: 30 November 2026</p>
+<div class="box"><strong>In short:</strong> Baagh has no internet permission. Everything it checks — apps, messages, calls and links — is checked on your phone, and <strong>nothing is ever sent to us or anyone else</strong>. We have no accounts, no ads, no analytics and no tracking.</div>
+<p>Baagh (বাঘ, “tiger”) is an Android app by Favn Group that warns people about phone scams in English and Bengali. This policy explains exactly what the app touches on your phone and why.</p>
+<h2>Information we collect</h2>
+<p><strong>None.</strong> The app cannot connect to the internet (it does not request Android’s <code>INTERNET</code> permission), so it cannot send information to us or to third parties.</p>
+<h2>What the app looks at on your phone, and why</h2>
+<table>
+<tr><th>Feature &amp; Android permission</th><th>What it looks at</th><th>What is kept</th></tr>
+<tr><td><strong>Risky-app scan</strong><br>See installed apps (<code>QUERY_ALL_PACKAGES</code>)</td><td>The list of installed apps, where each was installed from, and their permissions — to find apps that can steal OTPs.</td><td>Nothing. Results are shown on screen only.</td></tr>
+<tr><td><strong>Banking guard</strong><br>Usage access (<code>PACKAGE_USAGE_STATS</code>), background service</td><td>Which app is currently open, to notice when a bank/UPI app is opened while screen-sharing, casting or a call is active.</td><td>Your on/off choice and your list of “money apps”.</td></tr>
+<tr><td><strong>Message guard</strong><br>Notification access</td><td>The text of new SMS, WhatsApp, Telegram, Messenger and Gmail notifications, and notifications from payment apps (to spot UPI “collect requests”).</td><td>Messages are checked and immediately discarded. Only short fingerprints of recent notifications are held in memory to avoid duplicate warnings; they are never written to storage.</td></tr>
+<tr><td><strong>Call guard</strong><br>Caller ID &amp; spam app role</td><td>The number of incoming calls from people <em>not</em> in your contacts (Android does not show the app calls from contacts). Calls are never blocked or recorded.</td><td>The time of the last unknown call and whether it looked risky — not the number.</td></tr>
+<tr><td><strong>Link / QR check</strong><br>Camera via Google Play services</td><td>Text, links and QR codes you choose to check. QR scanning runs in Google Play services’ scanner; Baagh only receives the decoded text and does not get camera access itself.</td><td>Nothing.</td></tr>
+<tr><td><strong>Warnings</strong><br>Notifications, vibration, start at boot</td><td>—</td><td>Your language and settings.</td></tr>
+</table>
+<h2>Sharing</h2>
+<p>We do not share, sell or transfer any data — the app has no way to. Google Play services (used for QR scanning and app installs) operates under Google’s own privacy policy.</p>
+<h2>Keeping and deleting data</h2>
+<p>The small amount of data listed above stays on your phone until you clear the app’s data or uninstall it, which deletes it completely.</p>
+<h2>Children</h2>
+<p>Baagh is a general-audience safety app and is not directed at children under 13. It collects no personal information from anyone.</p>
+<h2>Changes</h2>
+<p>If a future version changes how data is handled, we will update this page and the date above before releasing it.</p>
+<h2>Contact</h2>
+<p>Favn Group · <a href="mailto:hello@favngroup.com">hello@favngroup.com</a></p>
+</main>
+<footer>© <span id="y">2026</span> Favn Group · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="mailto:hello@favngroup.com">hello@favngroup.com</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script></footer>
+</body>
+</html>
